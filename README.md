@@ -9,7 +9,7 @@ Disponible en freelance · [LinkedIn](https://www.linkedin.com/in/marouane-zg/)
 **Frontend** : Angular · TypeScript
 **Cloud & DevOps** : AWS · Docker · Kubernetes · Jenkins · CI/CD
 **Qualité** : TDD · architecture hexagonale · Clean Code
-**IA** : Python · NLP (TF-IDF, BERT) · LLM
+**IA** : Python · NLP (TF-IDF, BERT) · LLM · Claude Agent Skills
 
 ## 🚀 Projets phares
 
@@ -18,6 +18,7 @@ Disponible en freelance · [LinkedIn](https://www.linkedin.com/in/marouane-zg/)
 | [bananes-export](https://github.com/zmarou/bananes-export) | API REST complète, règles métier, conteneurisation | Spring Boot · Postgres · Docker · K8s · OpenAPI |
 | [account-bank](https://github.com/zmarou/account-bank) | Architecture hexagonale + TDD, back + front | Java · Spring · Angular |
 | [cv-scoring](https://github.com/zmarou/cv-scoring) | Scoring CV / fiche de poste (TF-IDF, BERT) | Python · NLP |
+| [claude-skills](https://github.com/zmarou/claude-skills) | 2 Agent Skills Claude en français : cadrage de projet logiciel (TDD) et demandes guidées | Claude · Agent Skills · Markdown |
 | [coding-katas](https://github.com/zmarou/coding-katas) | Katas TDD (Yatzy, enchères, pathfinding, multithread…) | Java · Kotlin |
 
 ## 📫 Contact

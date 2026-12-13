@@ -1,41 +1,26 @@
-### Hi there 👋
+# Marouane Z. · Développeur Java / Spring / Angular / AWS (freelance)
 
-I'm Marouane and this is my 
-<a href="https://www.linkedin.com/in/marouane-zg/"><img width="25" height="25" src="https://www.svgrepo.com/show/448234/linkedin.svg"/></a>
+Je conçois et modernise des applications métier : API Spring Boot, front Angular, déploiement cloud AWS.
+Disponible en freelance · [LinkedIn](https://www.linkedin.com/in/marouane-zg/)
 
-## 🛠 &nbsp; Languages and Tools :
+## 🛠 Stack
 
-<p align="left">
-<p>Backend:
-<img width="50" height="50" src="https://www.svgrepo.com/show/353924/java.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/354380/spring-icon.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/452238/jb-kotlin.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/374016/python.svg" />
-</p>
-<p>Frontend:
-<img width="50" height="50" src="https://www.svgrepo.com/show/452228/html-5.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/373427/angular.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/354416/svelte-icon.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/374032/reactjs.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/349540/typescript.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/349419/javascript.svg" />
-</p>
-<p>Cloud:
-<img width="50" height="50" src="https://www.svgrepo.com/show/448266/aws.svg" />
-</p>
-<p>CI/CD:
-<img width="50" height="50" src="https://www.svgrepo.com/show/353929/jenkins.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/508897/bash02.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/331370/docker.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/448233/kubernetes.svg" />
-<img width="50" height="50" src="https://www.svgrepo.com/show/452210/git.svg" />
-</p>
-<br />
-<br />
+**Backend** : Java 17/21 · Spring Boot · Spring Security · JPA/Hibernate · Kotlin · Kafka
+**Frontend** : Angular · TypeScript
+**Cloud & DevOps** : AWS · Docker · Kubernetes · Jenkins · CI/CD
+**Qualité** : TDD · architecture hexagonale · Clean Code
+**IA** : Python · NLP (TF-IDF, BERT) · LLM
 
+## 🚀 Projets phares
 
-## ⚙️ &nbsp;GitHub Analytics
+| Projet | Ce que ça montre | Stack |
+|---|---|---|
+| [bananes-export](https://github.com/zmarou/bananes-export) | API REST complète, règles métier, conteneurisation | Spring Boot · Postgres · Docker · K8s · OpenAPI |
+| [account-bank](https://github.com/zmarou/account-bank) | Architecture hexagonale + TDD, back + front | Java · Spring · Angular |
+| [cv-scoring](https://github.com/zmarou/cv-scoring) | Scoring CV / fiche de poste (TF-IDF, BERT) | Python · NLP |
+| [coding-katas](https://github.com/zmarou/coding-katas) | Katas TDD (Yatzy, enchères, pathfinding, multithread…) | Java · Kotlin |
+| _(à venir)_ projet SaaS / migration Java-Spring sur AWS | Projet vitrine principal | Spring Boot · Angular · AWS |
 
-<p align="center">
-	<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZMarou&layout=compact"/>
-</p>
+## 📫 Contact
+
+Une mission Java/Spring/Angular/AWS ? Écrivez-moi sur [LinkedIn](https://www.linkedin.com/in/marouane-zg/).

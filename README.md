@@ -19,7 +19,6 @@ Disponible en freelance · [LinkedIn](https://www.linkedin.com/in/marouane-zg/)
 | [account-bank](https://github.com/zmarou/account-bank) | Architecture hexagonale + TDD, back + front | Java · Spring · Angular |
 | [cv-scoring](https://github.com/zmarou/cv-scoring) | Scoring CV / fiche de poste (TF-IDF, BERT) | Python · NLP |
 | [coding-katas](https://github.com/zmarou/coding-katas) | Katas TDD (Yatzy, enchères, pathfinding, multithread…) | Java · Kotlin |
-| _(à venir)_ projet SaaS / migration Java-Spring sur AWS | Projet vitrine principal | Spring Boot · Angular · AWS |
 
 ## 📫 Contact
 
